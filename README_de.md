@@ -31,6 +31,7 @@ Das GitHub-Repository der Integration ist:
 |       Gerät                 | Wechselrichter-Status | Batteriestand | AC Schalter | DC Schalter | Gerät ausschalten | AC ECO Modus | DC ECO Modus | Arbeitsmodus wechseln | Schlafmodus |
 | :-------------------------: | :-------------------: | :-----------: | :---------: | :---------: | :---------------: | :----------: | :----------: | :-------------------: | :---------: | 
 | AP300                       |                      |     ✅      |      ✅       |             |                   |      ✅      |              |           ✅          |     ✅     |
+| AC500                       |          ✅          |     ✅      |      ✅       |      ✅     |                   |      ✅      |      ✅      |          ✅          |            |
 | EL300                       |                      |     ✅      |      ✅       |      ✅     |                   |      ✅      |      ✅      |          ✅          |     ✅     |
 | EL320,AORA320               |                      |     ✅      |      ✅       |      ✅     |                   |      ✅      |      ✅      |          ✅          |     ✅     |
 | EL400                       |                      |     ✅      |      ✅       |      ✅     |                   |      ✅      |      ✅      |          ✅          |     ✅     |

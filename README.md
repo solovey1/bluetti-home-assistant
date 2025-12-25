@@ -32,6 +32,7 @@ The Integration's github repository is:
 | Power Station Model         | Inverter Status | Battery SOC | AC Switch | DC Switch | power switch | AC ECO | DC ECO | Work mode switch | Sleep Mode       | 
 | :-------------------------: | :-------------: | :---------: | :-------: |:--------:| :----------: |:------:| :----: | :--------------: | :--------------: | 
 | AP300                       |                 |     ✅      |    ✅     |          |              |   ✅   |        |        ✅        |       ✅      |
+| AC500                       |       ✅        |     ✅      |    ✅     |     ✅   |              |   ✅   |   ✅   |        ✅        |                |
 | EL300                       |                 |     ✅      |    ✅     |     ✅   |              |   ✅   |   ✅   |        ✅        |       ✅      |
 | EL320,AORA320               |                 |     ✅      |    ✅     |     ✅   |              |   ✅   |   ✅   |        ✅        |       ✅      |
 | EL400                       |                 |     ✅      |    ✅     |     ✅   |              |   ✅   |   ✅   |        ✅        |       ✅      |
