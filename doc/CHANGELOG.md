@@ -1,3 +1,8 @@
+# 1.0.2 2025-12-25
+New power station model has been supported:
+
+- AC500
+
 # 1.0.1 2025-12-15
 New power station models have been supported:
 

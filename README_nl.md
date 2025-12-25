@@ -31,6 +31,7 @@ De GitHub-repository van de integratie is:
 |      Powerstationmodel      | Omvormerstatus | Batterij-SOC | AC-schakelaar | DC-schakelaar | Hoofdschakelaar | AC ECO | DC ECO | Werkmodusschakelaar | Slaap Modus |
 | :-------------------------: | :-------------: | :---------: | :-----------: | :-----------: | :-------------: | :----: | :----: | :-----------------: | :---------: | 
 | AP300                       |                 |     ✅      |      ✅      |               |                 |   ✅   |        |          ✅         |      ✅    |
+| AC500                       |       ✅        |     ✅      |      ✅      |       ✅      |                 |   ✅   |   ✅   |          ✅        |              |
 | EL300                       |                 |     ✅      |      ✅      |       ✅      |                 |   ✅   |   ✅   |          ✅        |      ✅     |
 | EL320,AORA320               |                 |     ✅      |      ✅      |       ✅      |                 |   ✅   |   ✅   |          ✅        |      ✅     |
 | EL400                       |                 |     ✅      |      ✅      |       ✅      |                 |   ✅   |   ✅   |          ✅        |      ✅     |
